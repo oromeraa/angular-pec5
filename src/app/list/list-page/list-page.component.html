@@ -1,1 +1,27 @@
-<p>list-page works!</p>
+<h1>Listado de alumnos (virtual scroll)</h1>
+
+<div class="students-table">
+  <div class="table-header">
+    <span>Nombre</span>
+    <span>Sexo</span>
+    <span>Nota Final</span>
+    <span>Ausencias</span>
+    <span>Estado</span>
+  </div>
+
+  <cdk-virtual-scroll-viewport itemSize="48" class="table-scrolling">
+    <div class="table-row" *cdkVirtualFor="let student of students">
+      <span>{{ student.name }} {{ student.surname }}</span>
+      <span>{{ student.gender }}</span>
+      <span>{{ student.score }}</span>
+      <span>{{ student.absences }}</span>
+      <span>
+        @if (student.score < 5) {
+          <mat-chip highlighted color="warn">Suspendido</mat-chip>
+        } @else {
+          <mat-chip highlighted color="primary">Aprobado</mat-chip>
+        }
+      </span>
+    </div>
+  </cdk-virtual-scroll-viewport>
+</div>

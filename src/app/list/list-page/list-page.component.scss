@@ -1,0 +1,22 @@
+.students-table {
+  overflow: hidden;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 0 0.75rem;
+  height: 48px;
+  border-bottom: 1px solid lightgray;
+}
+
+.table-header {
+  font-weight: bold;
+  background: whitesmoke;
+}
+
+.table-scrolling {
+  height: 500px;
+}
