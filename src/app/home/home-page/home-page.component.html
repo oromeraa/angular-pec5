@@ -1,1 +1,34 @@
-<p>home-page works!</p>
+<h2>Listado de alumnos</h2>
+
+<table class="students-table">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Sexo</th>
+      <th>Nota Final</th>
+      <th>Faltas Asistencia</th>
+      <th>Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (student of students; track student.id) {
+      <tr>
+        <td>{{ student.name }} {{ student.surname }}</td>
+        <td>{{ student.gender }}</td>
+        <td>{{ student.score }}</td>
+        <td>{{ student.absences }}</td>
+        <td>
+          @if (student.score < 5) {
+            <mat-chip highlighted color="warn">Suspendido</mat-chip>
+          } @else {
+            <mat-chip highlighted color="primary">Aprobado</mat-chip>
+          }
+        </td>
+      </tr>
+    } @empty {
+      <tr>
+        <td colspan="5" class="empty">No hay alumnos para mostrar.</td>
+      </tr>
+    }
+  </tbody>
+</table>

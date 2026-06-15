@@ -1,7 +1,12 @@
-<nav class="main-menu">
-  <a routerLink="/home" routerLinkActive="active">Home</a>
-  <a routerLink="/list" routerLinkActive="active">List</a>
-  <a routerLink="/statistics" routerLinkActive="active">Statistics</a>
-</nav>
+<mat-toolbar color="primary">
+  <div class="title-pec">PEC5</div>
+  <div class="link-row">
+    <a mat-stroked-button color="accent" href="/home">Home</a>
+    <a mat-stroked-button color="accent" href="/list">List</a>
+    <a mat-stroked-button color="accent" href="/statistics">Statistics</a>
+  </div>
+</mat-toolbar>
 
-<router-outlet></router-outlet>
+<main>
+  <router-outlet></router-outlet>
+</main>
