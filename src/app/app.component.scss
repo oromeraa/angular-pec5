@@ -1,0 +1,18 @@
+.main-menu {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #1976d2;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+
+    &.active {
+      background: rgba(255, 255, 255, 0.25);
+    }
+  }
+}
