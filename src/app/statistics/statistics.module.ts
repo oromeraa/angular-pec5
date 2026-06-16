@@ -1,23 +1,21 @@
-import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { NgModule } from '@angular/core';
 
-import { StatisticsRoutingModule } from './statistics-routing.module';
-import { StatisticsPageComponent } from './statistics-page/statistics-page.component';
-import { ResumeDataComponent } from './resume-data/resume-data.component';
 import { GenderComponent } from './gender/gender.component';
 import { GeneralResultsComponent } from './general-results/general-results.component';
+import { ResumeDataComponent } from './resume-data/resume-data.component';
+import { StatisticsPageComponent } from './statistics-page/statistics-page.component';
+import { StatisticsRoutingModule } from './statistics-routing.module';
 
+import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 
 @NgModule({
   declarations: [
     StatisticsPageComponent,
     ResumeDataComponent,
     GenderComponent,
-    GeneralResultsComponent
+    GeneralResultsComponent,
   ],
-  imports: [
-    CommonModule,
-    StatisticsRoutingModule
-  ]
+  imports: [CommonModule, StatisticsRoutingModule, MatProgressSpinnerModule],
 })
-export class StatisticsModule { }
+export class StatisticsModule {}

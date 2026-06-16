@@ -1,1 +1,40 @@
-<p>statistics-page works!</p>
+<h1>Estadísticas de alumnos</h1>
+
+@defer {
+  <div class="block">
+    <app-resume-data></app-resume-data>
+  </div>
+} @placeholder (minimum 1500ms) {
+  <div class="block">
+    <mat-progress-spinner
+      mode="indeterminate"
+      diameter="48"
+    ></mat-progress-spinner>
+  </div>
+}
+
+@defer (on viewport) {
+  <div class="block">
+    <app-gender></app-gender>
+  </div>
+} @placeholder (minimum 1500ms) {
+  <div class="block">
+    <mat-progress-spinner
+      mode="indeterminate"
+      diameter="48"
+    ></mat-progress-spinner>
+  </div>
+}
+
+@defer (on viewport) {
+  <div class="block">
+    <app-general-results></app-general-results>
+  </div>
+} @placeholder (minimum 1500ms) {
+  <div class="block">
+    <mat-progress-spinner
+      mode="indeterminate"
+      diameter="48"
+    ></mat-progress-spinner>
+  </div>
+}
